@@ -1,2 +1,2 @@
-A simple and interactive Weather Web App that allows users to check the current weather for any city by entering the location. Built with HTML, CSS, and JavaScript, it fetches data from WeatherAPI
- and displays temperature, weather condition, humidity, wind speed, and an icon representing the weather. The app is responsive, easy to use, and handles invalid or empty input gracefully, making it a practical tool for quickly checking local weather conditions.
+A simple and interactive Weather Web App that allows users to check the current weather for any city by entering the location. Built with HTML, CSS, and JavaScript, it fetches data from WeatherAPI,
+ and it displays temperature, weather condition, humidity, wind speed, and an icon representing the weather. The app is responsive, easy to use, and handles invalid or empty input gracefully, making it a practical tool for quickly checking local weather conditions.
