@@ -3,7 +3,7 @@ const apiKey = "b53b8a308010495c846190111252011";
 document.getElementById("checkWeather").addEventListener("click", () => {
   const location = document.getElementById("locationInput").value.trim();
   if (!location) {
-    alert("Please enter the city name.");
+    alert("Please enter the city name:");
     return;
   }
   fetchWeather(location);
@@ -28,6 +28,6 @@ function displayWeather(data) {
   document.getElementById("temperature").innerText = `Temperature: ${data.current.temp_c}°C`;
   document.getElementById("condition").innerText = `Condition: ${data.current.condition.text}`;
   document.getElementById("humidity").innerText = `Humidity: ${data.current.humidity}%`;
-  document.getElementById("wind").innerText = `Wind: ${data.current.wind_kph} kph`;
+  document.getElementById("windd").innerText = `Wind: ${data.current.wind_kph} kph`;
   document.getElementById("weatherIcon").src = data.current.condition.icon;
 }
