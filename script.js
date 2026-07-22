@@ -3,7 +3,7 @@ const apiKey = "b53b8a308010495c846190111252011";
 document.getElementById("checkWeather").addEventListener("click", () => {
   const location = document.getElementById("locationInput").value.trim();
   if (!location) {
-    alert("Please enter a city name.");
+    alert("Please enter the city name.");
     return;
   }
   fetchWeather(location);
